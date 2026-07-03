@@ -1,0 +1,13 @@
+body{
+    text-align: center;
+    margin-top: 100px;
+    font-family: Arial;
+    background-color: white;
+    color: rgba(83, 77, 71, 0.773);
+}
+
+button{
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+}
